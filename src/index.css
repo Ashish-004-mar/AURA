@@ -15,12 +15,12 @@
 @layer base {
   body {
     @apply bg-aura-black text-white selection:bg-aura-blue/30;
-    overflow: hidden;
   }
 
   /* Custom Scrollbar */
   ::-webkit-scrollbar {
     width: 6px;
+    height: 6px;
   }
 
   ::-webkit-scrollbar-track {
@@ -32,10 +32,6 @@
   }
 }
 
-.chat-container {
-  mask-image: linear-gradient(to bottom, transparent, black 5%, black 95%, transparent);
-}
-
 .glass-card {
   @apply bg-aura-dark/80 backdrop-blur-xl border border-aura-border;
 }
@@ -44,13 +40,17 @@
   @apply text-sm leading-relaxed;
 }
 
+.chat-markdown :where(img, video) {
+  @apply h-auto max-w-full;
+}
+
 .chat-markdown table {
   @apply w-full border-collapse;
 }
 
 .chat-markdown th, 
 .chat-markdown td {
-  @apply border border-aura-border px-4 py-2 text-left;
+  @apply min-w-16 border border-aura-border px-2 py-2 text-left sm:px-4;
 }
 
 .chat-markdown th {

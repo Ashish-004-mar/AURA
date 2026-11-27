@@ -7,7 +7,7 @@ import ChatInterface from './components/ChatInterface';
 
 export default function App() {
   return (
-    <div className="min-h-screen">
+    <div className="min-h-dvh w-full max-w-full overflow-x-clip">
       <ChatInterface />
     </div>
   );
